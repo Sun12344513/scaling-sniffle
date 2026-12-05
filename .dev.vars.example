@@ -1,0 +1,5 @@
+# Local Wrangler development secrets/vars (copy to .dev.vars if needed)
+APP_URL="http://localhost:3000"
+ENABLE_WORKERS_AI="false"
+MOONPRO_LLAMACPP_URL=""
+MOONPRO_OLLAMA_URL=""

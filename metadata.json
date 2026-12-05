@@ -1,0 +1,8 @@
+{
+  "name": "MoonPro",
+  "description": "MoonPro by Moon Studio — Your intelligent workspace for conversations, creativity, research, and productivity.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
